@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>New Year Init</title>
+  <style>
+    body {
+      background: #0d1117;
+      color: #c9d1d9;
+      font-family: monospace;
+      padding: 25px;
+    }
+    .comment { color: #8b949e; }
+    .string { color: #a5d6ff; }
+  </style>
+</head>
+<body>
+
+<pre>
+<span class="comment">// Initializing New Year Protocol</span>
+
+function newYear() {
+    console.log(<span class="string">"Happy New Year in advance!"</span>);
+    console.log(<span class="string">"Courtesy, Philemon"</span>);
+}
+
+newYear();
+</pre>
+
+<script>
+  setTimeout(() => {
+    const subject = "Happy New Year 🎊";
+    const body =
+      "Happy New Year in advance!\n\nCourtesy,\nPhilemon";
+
+    window.location.href =
+      "mailto:?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
+  }, 4000); // 4 seconds
+</script>
+
+</body>
+</html>
